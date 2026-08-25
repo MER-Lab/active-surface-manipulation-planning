@@ -16,7 +16,7 @@ export const physicalExperiments = [
   { key: 'l-task-2', label: 'L Task 2', src: video('experiments/L_task2.mp4') },
   { key: 'l-task-3', label: 'L Task 3', src: video('experiments/L_task3.mp4') },
   { key: 't-task-1', label: 'T Task 1', src: video('experiments/T_task1.mp4') },
-  // { key: 't-task-2', label: 'T Task 2', src: video('experiments/T_task2.mp4') },
+  { key: 't-task-2', label: 'T Task 2', src: video('experiments/T_task2.mp4') },
   { key: 'jello-task-1', label: 'Jello Task 1', src: video('experiments/Jello_task1.mp4') },
   { key: 'jello-task-2', label: 'Jello Task 2', src: video('experiments/Jello_task2.mp4') },
   { key: 'jello-task-3', label: 'Jello Task 3', src: video('experiments/Jello_task3.mp4') },
