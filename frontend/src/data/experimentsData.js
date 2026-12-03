@@ -33,6 +33,15 @@ export const simulationExperiments = [
   { key: 'sim-exp-3', label: 'T-shape', src: video('experiments/T.mp4') },
 ]
 
+export const everydayObjectShowcases = [
+  { key: 'charger', label: 'Charger', src: video('RealWorldDemo/ChargerRepositioning.mp4') },
+  { key: 'knife', label: 'Knife', src: video('RealWorldDemo/KniefRepositioning.mp4') },
+  { key: 'peeler', label: 'Peeler', src: video('RealWorldDemo/Peeler_final.mp4') },
+  { key: 'rubiks-cube', label: "Rubik's Cube", src: video('RealWorldDemo/RubikSolved.mp4') },
+  { key: 'thermometer', label: 'Thermometer', src: video('RealWorldDemo/Thermo_final.mp4') },
+  { key: 'wooden-spatula', label: 'Wooden Spatula', src: video('RealWorldDemo/Wood_final.mp4') },
+]
+
 // `walkthroughHref` links to a full setup video for that stage — leave null
 // until the corresponding YouTube link is ready; the button renders disabled.
 export const opensourceHighlights = [

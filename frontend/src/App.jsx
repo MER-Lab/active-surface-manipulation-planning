@@ -6,7 +6,7 @@ import AbstractSection from './sections/AbstractSection'
 import IntroVideosSection from './sections/IntroVideosSection'
 import OpensourceSection from './sections/OpensourceSection'
 import { paperInfo } from './data/paperInfo'
-import { physicalExperiments, simulationExperiments } from './data/experimentsData'
+import { physicalExperiments, simulationExperiments, everydayObjectShowcases } from './data/experimentsData'
 
 function App() {
   return (
@@ -29,6 +29,11 @@ function App() {
         title="Simulation Experiments in SE(3) with the BOP Gripper"
         experiments={simulationExperiments}
         videoSide="right"
+      />
+      <ExperimentVideoSelector
+        title="Showcases with Everyday Objects"
+        experiments={everydayObjectShowcases}
+        videoSide="left"
       />
       <OpensourceSection />
       <Footer />
